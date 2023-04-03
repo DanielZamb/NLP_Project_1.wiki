@@ -1,10 +1,10 @@
 # Integrantes & roles:
 
-### Daniel Zambrano: 201914912 [Líder de proyecto]
+* Daniel Zambrano: 201914912 [Líder de proyecto]
 
-### Juan David Bautista Parra: 201812764 [Líder de negocio]
+* Juan David Bautista Parra: 201812764 [Líder de negocio]
 
-### Juan Diego Lugo: 201913094 [Líder de datos y analítica]
+* Juan Diego Lugo: 201913094 [Líder de datos y analítica]
 
 
 # Seguimiento de las Reuniones
