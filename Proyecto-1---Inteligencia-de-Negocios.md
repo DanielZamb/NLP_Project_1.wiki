@@ -1,4 +1,4 @@
-#Integrantes & roles:
+# Integrantes & roles:
 
 Daniel Zambrano: 201914912 [Líder de proyecto]
 Juan David Bautista Parra: 201812764 [Líder de negocio]
@@ -19,7 +19,7 @@ Reunión de seguimiento 2- 1 de Abril del 2023 (20 mins) Fue una reunión para p
 
 Reunión de finalización - 19 oct 2022 (2 hrs) En esta reunión nos enfocamos en dejar todas las cosas correctamente nombradas, bien documentadas, perfeccionar el documento y limpiar el código lo máximo posible para su entendimiento. Adicionalmente, se modificó el modelo que mejor resultado dió para generar los datos con una predicción con base a los datos no etiquetados.
 
-###Enlaces
+### Enlaces
 
 https://github.com/DanielZamb/NLP_Project_1
 
