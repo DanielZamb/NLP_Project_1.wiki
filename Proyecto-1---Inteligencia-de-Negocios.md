@@ -26,3 +26,7 @@ Reunión de finalización - 19 oct 2022 (2 hrs) En esta reunión nos enfocamos e
 https://github.com/DanielZamb/NLP_Project_1
 
 Bajo este repositorio se encuentra todo los entegrables(Documento, presentación, Algoritmos) para esta primera entrega
+
+Video.
+
+https://youtu.be/1cn4dNACRIk
