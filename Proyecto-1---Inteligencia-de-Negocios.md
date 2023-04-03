@@ -1,13 +1,13 @@
 # Integrantes & roles:
 
-Daniel Zambrano: 201914912 [Líder de proyecto]
+### Daniel Zambrano: 201914912 [Líder de proyecto]
 
-Juan David Bautista Parra: 201812764 [Líder de negocio]
+### Juan David Bautista Parra: 201812764 [Líder de negocio]
 
-Juan Diego Lugo: 201913094 [Líder de datos y analítica]
+### Juan Diego Lugo: 201913094 [Líder de datos y analítica]
 
 
-### Seguimiento de las Reuniones
+# Seguimiento de las Reuniones
 
 Reunión de lanzamiento y planeación - 27 de Marzo del 2023 (35 mins) El día 27 de Marzo nos reunimos para leer el enunciado del proyecto y poder definir el proyecto que queríamos trabajar, los roles y las tareas que iba a realizar cada integrante en el grupo. Con la asignación de los roles nos definimos las tareas que se van a realizar en el proyecto.
 
